@@ -9,5 +9,4 @@ https://github.com/Icaro-Martins/databricks/docs/1.create_external_location.htm
 
 [Ver notebook HTML](https://icaro-martins.github.io/databricks/docs/1.create_external_location.html)
 
-
-***
+docs/1.create_external_location.html
