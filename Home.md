@@ -11,3 +11,5 @@ https://github.com/Icaro-Martins/databricks/docs/1.create_external_location.htm
 🔗 [Ver notebook HTML](./databricks/docs/1.create_external_location.html)
 
 
+[Ver notebook HTML](https://Icaro-Martins.github.io/databricks/databricks/docs/1.create_external_location.html)
+
