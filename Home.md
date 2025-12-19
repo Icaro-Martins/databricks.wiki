@@ -26,7 +26,7 @@ baseada em boas práticas amplamente adotadas no mercado.
 
 ### 📐 Diagrama de Arquitetura
 
-![Arquitetura Lakehouse – Azure + Databricks](URL_DA_IMAGEM_AQUI)
+! [Arquitetura Lakehouse – Azure + Databricks](URL_DA_IMAGEM_AQUI)
 
 **Descrição da arquitetura:**
 - Ingestão de dados batch e streaming
