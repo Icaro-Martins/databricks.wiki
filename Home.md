@@ -7,7 +7,6 @@ aplicadas em projetos práticos, utilizando conceitos modernos de **Data Enginee
 
 Aqui você encontrará desde a visão arquitetural até detalhes de implementação dos projetos.
 
----
 
 ## 🎯 Objetivo desta Wiki
 
@@ -16,7 +15,6 @@ Aqui você encontrará desde a visão arquitetural até detalhes de implementaç
 - Servir como material técnico para **recrutadores e líderes técnicos**
 - Centralizar diagramas, fluxos e decisões técnicas
 
----
 
 ## 🏗️ Arquitetura de Referência
 
@@ -37,7 +35,6 @@ baseada em boas práticas amplamente adotadas no mercado.
 - Governança, segurança e controle de acesso
 - Disponibilização para consumo analítico
 
----
 
 ## 🗂️ Projetos Documentados
 
@@ -52,7 +49,6 @@ Os projetos estão organizados por tema e tipo de processamento:
 ### 🔹 Governança e Segurança
 - [Governança de Dados com Unity Catalog](Governanca-Unity-Catalog)
 
----
 
 ## 🧠 Conceitos e Estudos
 
@@ -63,7 +59,6 @@ Além dos projetos, esta Wiki também contém estudos e referências sobre:
 - Performance e otimização
 - Boas práticas em ambientes cloud
 
----
 
 ## 📌 Como navegar
 
@@ -74,8 +69,6 @@ Além dos projetos, esta Wiki também contém estudos e referências sobre:
   - Fluxo de dados
   - Decisões técnicas
   - Tecnologias utilizadas
-
----
 
 📬 **Contato:**  
 Para dúvidas ou conexões profissionais, acesse meu  
