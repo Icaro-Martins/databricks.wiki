@@ -12,7 +12,7 @@ Aqui você encontrará desde a visão arquitetural até detalhes de implementaç
 
 - Documentar projetos de **Engenharia de Dados de ponta a ponta**
 - Demonstrar **raciocínio arquitetural** e boas práticas
-- Servir como material técnico para **recrutadores e líderes técnicos**
+- Servir como material técnico
 - Centralizar diagramas, fluxos e decisões técnicas
 
 
